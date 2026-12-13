@@ -180,7 +180,7 @@ window.PORTFOLIO = {
       image: "assets/images/projects/portfolio-preview.jpg",
       imageAlt: "Screenshot of the HH’Sohag portfolio home page",
       live: "",    /* [PLACEHOLDER] add the GitHub Pages address once it is published */
-      repo: "https://github.com/Hh-Sohag/Website_HH-S" },   /* [VERIFIED] */
+      repo: "https://github.com/Hh-Sohag/Website_HH-S"},   /* [VERIFIED] */
 
     { id: "ph-web", featured: true, category: "Clone Website",
       title: "Amazon Website Clone(NexGen)",
