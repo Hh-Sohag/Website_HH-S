@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | MD Hasibul Hasan Sohag</title>
+<meta name="description" content="Get in touch with MD Hasibul Hasan Sohag about frontend development, internships or collaborations. Message form, GitHub and social links.">
+<meta name="author" content="MD Hasibul Hasan Sohag">
+<meta property="og:site_name" content="HH’Sohag">
+<meta property="og:title" content="Contact | MD Hasibul Hasan Sohag">
+<meta property="og:description" content="Get in touch with MD Hasibul Hasan Sohag about frontend development, internships or collaborations. Message form, GitHub and social links.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hh-sohag.github.io/Website_HH-S/contact.html">
+<meta property="og:image" content="https://hh-sohag.github.io/Website_HH-S/assets/images/og-cover.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HH’Sohag, MD Hasibul Hasan Sohag, Aspiring Frontend Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact | MD Hasibul Hasan Sohag">
+<meta name="twitter:description" content="Get in touch with MD Hasibul Hasan Sohag about frontend development, internships or collaborations. Message form, GitHub and social links.">
+<meta name="twitter:image" content="https://hh-sohag.github.io/Website_HH-S/assets/images/og-cover.jpg">
+<meta name="theme-color" content="#100F19">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/hero3d.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/theme.css"><link rel="stylesheet" href="css/pages.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" tabindex="-1">
+<section class="pg-hero" aria-labelledby="t-hero"><div class="wrap">
+  <span class="pg-num" aria-hidden="true">07</span>
+  <p class="eyebrow">Contact</p>
+  <h1 id="t-hero" class="rv">Let’s talk about <span class="hl">what you’re building</span>.</h1>
+  <p class="lead rv">Have a project, an internship opportunity, or just want to talk frontend and design? I’d be glad to hear from you.</p>
+</div></section>
+
+<section aria-labelledby="t-form" style="padding-top:1rem"><div class="wrap ct-grid">
+  <div class="glass ct-form rv">
+    <h2 id="t-form">Send a message</h2>
+    <p class="lead" style="font-size:1rem">All fields are required.</p>
+    <form id="contact-form" novalidate>
+      <div class="fld-row">
+        <div class="fld"><label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-required="true" aria-invalid="false" aria-describedby="err-name"><p class="err" id="err-name"></p></div>
+        <div class="fld"><label for="f-email">Email address <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-required="true" aria-invalid="false" aria-describedby="err-email"><p class="err" id="err-email"></p></div>
+      </div>
+      <div class="fld"><label for="f-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+        <input id="f-subject" name="subject" type="text" placeholder="What is this about?" required aria-required="true" aria-invalid="false" aria-describedby="err-subject"><p class="err" id="err-subject"></p></div>
+      <div class="fld"><label for="f-message">Message <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="f-message" name="message" rows="6" placeholder="Tell me a little about your idea or opportunity…" required aria-required="true" aria-invalid="false" aria-describedby="err-message msg-count" maxlength="2100"></textarea>
+        <div class="fld-foot"><p class="err" id="err-message"></p><span class="count" id="msg-count">0 / 2000</span></div></div>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="form-actions"><button class="btn primary" type="submit">Send Message</button></div>
+      <div role="status" aria-live="polite" id="form-status-wrap"><div id="form-status" hidden></div></div>
+    </form>
+    <div class="setup-note" id="form-note"><strong>Setup needed: this form isn’t live yet.</strong> It checks your input but cannot send anything until a sending service is connected:
+      <ol><li>Create a free form endpoint (for example at formspree.io).</li><li>Paste its URL into <code>contact.formEndpoint</code> in <code>js/data.js</code>.</li><li>Optional: add your public email to <code>social.email</code>, which lets the form open the visitor’s email app instead.</li></ol></div>
+  </div>
+  <aside class="ct-side rv" aria-labelledby="t-find">
+    <div><h2 id="t-find">Find me online</h2><p class="lead" style="font-size:.98rem">Prefer email or a social profile? Use any of these.</p></div>
+    <ul class="ct-list" id="ct-methods"></ul>
+  </aside>
+</div></section>
+<section class="closing"><div class="wrap"><div class="glass cta rv">
+  <h2>Thanks for stopping by.</h2>
+  <p class="lead">Whether it’s a project, an opportunity or just a hello, I’m glad you’re here. I’ll do my best to reply thoughtfully.</p>
+  <div class="actions"><a class="btn primary" href="projects.html">Explore my projects</a><a class="btn ghost" href="about.html">More about me</a></div>
+</div></div></section>
+</main>
+<noscript><p style="padding:1rem">This site uses JavaScript for its content. Navigation: <a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="skills.html">Skills</a> · <a href="projects.html">Projects</a> · <a href="experience.html">Experience</a> · <a href="achievements.html">Achievements</a> · <a href="contact.html">Contact</a></p></noscript>
+<script src="js/data.js"></script><script src="js/icons.js"></script><script src="js/components.js"></script><script src="js/render.js"></script><script src="js/contact.js"></script><script src="js/main.js"></script><script src="js/effects.js"></script>
+</body></html>

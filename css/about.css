@@ -1,0 +1,95 @@
+/* About page. Uses the shared tokens from main.css; nothing here affects other pages. */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ab-hero{padding:9rem 0 4rem;overflow-x:clip}
+.ab-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.ab-copy h1{font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.08;letter-spacing:-.035em;margin:1.1rem 0 1.4rem}
+.ab-copy .hl{box-shadow:inset 0 -.14em 0 color-mix(in srgb,var(--ac) 75%,transparent)}
+.ab-intro p{max-width:56ch;margin-bottom:1rem;color:var(--mu);font-size:clamp(1rem,1.3vw,1.12rem)}
+.ab-photo{position:relative;margin:0;justify-self:center;width:min(380px,100%)}
+.ab-photo::before{content:"";position:absolute;inset:-5%;border:1px solid var(--bd);border-radius:38px;transform:rotate(-4deg)}
+.ab-glow{position:absolute;inset:-16%;z-index:-1;background:radial-gradient(closest-side,rgba(167,139,250,.5),transparent 72%);filter:blur(30px)}
+.ab-dots{position:absolute;right:-.8rem;top:-1.2rem;width:110px;height:110px;z-index:-1;opacity:.55;background:radial-gradient(var(--v) 1.4px,transparent 1.7px) 0 0/16px 16px}
+.ab-frame{padding:.6rem;border-radius:28px;transform:rotate(2deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ab-photo:hover .ab-frame{transform:rotate(0)}
+.ab-frame img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:22px}
+.ab-chip{position:absolute;left:-.8rem;bottom:2rem;display:flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border-radius:99px;font-size:.85rem}
+.ab-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.ab-split{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.ab-head{position:sticky;top:7rem}
+.ab-head h2{margin:.8rem 0 1rem}
+.ab-head-row{position:static;margin-bottom:2.5rem}
+.ab-head-row .lead{max-width:46ch}
+/* timeline */
+.timeline{position:relative;display:grid;gap:1.2rem;margin:0;padding:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:11px;top:1.6rem;bottom:1.6rem;width:1px;background:linear-gradient(var(--v),var(--bd) 70%,transparent)}
+.tl{position:relative;padding-left:3rem}
+.tl::before{content:"";position:absolute;left:4px;top:1.55rem;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--v);box-shadow:0 0 0 5px color-mix(in srgb,var(--v) 16%,transparent)}
+.tl:last-child::before{background:var(--ac);border-color:var(--ac)}
+.tl-card{padding:1.3rem 1.5rem;border-radius:18px;transition:transform .35s,border-color .3s}
+.tl-card:hover{transform:translateX(5px);border-color:color-mix(in srgb,var(--v) 55%,var(--bd))}
+.tl-n{display:block;margin-bottom:.4rem;font:600 .75rem var(--fd);letter-spacing:.18em;color:var(--v)}
+.tl-card h3,.do-card h3,.ex-card h3{font-size:1.15rem;margin-bottom:.45rem}
+.tl-card p,.do-card p,.ex-card p{color:var(--mu);font-size:.96rem}
+/* what I do */
+.do-grid,.ex-grid{display:grid;gap:1.2rem}
+.do-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.ex-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.do-card{padding:1.7rem;border-radius:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.do-card:hover,.tech:hover,.ex-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--ac) 45%,var(--bd))}
+.ico{display:grid;place-items:center;width:52px;height:52px;margin-bottom:1.2rem;border-radius:14px;color:var(--v);background:color-mix(in srgb,var(--v) 15%,transparent);border:1px solid color-mix(in srgb,var(--v) 30%,transparent);transition:background .3s,color .3s}
+.ico svg{width:26px;height:26px}
+.do-card:hover .ico{background:var(--ac);border-color:var(--ac);color:var(--on-ac)}
+/* technologies */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0;padding:0;list-style:none}
+.tech{display:flex;flex-direction:column;align-items:center;gap:.9rem;padding:1.5rem 1rem;border-radius:18px;color:var(--tx);transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.tech svg{width:46px;height:46px}
+.tech span{font:600 .95rem var(--fd)}
+/* currently exploring */
+.ex-card{position:relative;overflow:hidden;padding:1.8rem;border-radius:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.ex-card::before{content:"";position:absolute;left:0;top:0;width:0;height:2px;background:var(--ac);transition:width .6s}
+.ex-card:hover::before{width:100%}
+.ex-n{display:block;margin-bottom:1rem;font:700 3rem/1 var(--fd);color:transparent;-webkit-text-stroke:1px color-mix(in srgb,var(--v) 60%,transparent)}
+/* philosophy */
+.quote{position:relative;margin:0;padding:clamp(3rem,8vw,6rem) 1rem;text-align:center}
+.quote::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(closest-side,rgba(167,139,250,.18),transparent 75%)}
+.q-mark{position:absolute;left:50%;top:0;transform:translateX(-50%);font:700 clamp(7rem,18vw,13rem)/1 var(--fd);color:var(--v);opacity:.22;pointer-events:none}
+.quote blockquote{position:relative;margin:0}
+.quote p{font:600 clamp(1.7rem,4.4vw,3.2rem)/1.18 var(--fd);letter-spacing:-.03em;color:var(--mu);max-width:16em;margin:0 auto}
+.quote em{font-style:normal;color:var(--tx)}
+.quote figcaption{margin-top:1.6rem;font:600 .8rem var(--fd);letter-spacing:.22em;text-transform:uppercase;color:var(--mu)}
+.quote figcaption::before{content:"";display:inline-block;width:28px;height:1px;margin-right:.8rem;vertical-align:middle;background:var(--ac)}
+/* future vision */
+.vision{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,4.5rem) 1.5rem;border-radius:28px;text-align:center}
+.vision::before{content:"";position:absolute;left:50%;top:-40%;width:70%;aspect-ratio:1;transform:translateX(-50%);z-index:-1;background:radial-gradient(closest-side,rgba(167,139,250,.28),transparent 72%)}
+.vision .eyebrow::before{display:none}
+.vision h2{font-size:clamp(1.8rem,4.2vw,3rem);margin:.8rem 0 1rem}
+.vision .lead{margin:0 auto}
+.vision .actions{justify-content:center}
+[data-theme=light] .ab-glow,[data-theme=light] .quote::before{opacity:.55}
+@media(max-width:900px){
+.ab-hero{padding-top:7.5rem}
+.ab-hero-grid,.ab-split{grid-template-columns:1fr}
+.ab-head{position:static}
+.ab-photo{width:min(320px,86%)}
+}
+@media(max-width:480px){.tl{padding-left:2.4rem}.timeline::before{left:8px}.tl::before{left:1px}}
+
+/* background, dual journey, focus areas, interests (added in the full-site pass) */
+.bg-split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.bg-text p{color:var(--mu);max-width:56ch;margin-bottom:1rem;font-size:clamp(1rem,1.3vw,1.1rem)}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem);align-items:start}
+.dual-h{display:flex;align-items:center;gap:.9rem;margin-bottom:1.6rem;font-size:1.35rem}
+.dual-h .ico{margin:0;width:44px;height:44px}
+.focus-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.focus-card{padding:clamp(1.6rem,3vw,2.2rem);border-radius:20px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.focus-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--ac) 45%,var(--bd))}
+.focus-card:hover .ico{background:var(--ac);border-color:var(--ac);color:var(--on-ac)}
+.focus-card h3{font-size:1.3rem;margin-bottom:.4rem}
+.focus-lead{color:var(--tx);opacity:.85;margin-bottom:1rem}
+.focus-card ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.focus-card li{position:relative;padding-left:1.4rem;color:var(--mu);font-size:.96rem}
+.focus-card li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--ac)}
+.interests{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;padding:0;margin:2.2rem 0 0}
+.interests .chip{font-size:.95rem;padding:.5rem 1.1rem;color:var(--tx);background:var(--glass)}
+.int-label{margin-top:2.6rem;font:600 .78rem var(--fd);letter-spacing:.2em;text-transform:uppercase;color:var(--mu)}
+@media(max-width:900px){.bg-split,.dual{grid-template-columns:1fr}}
